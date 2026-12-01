@@ -1,0 +1,11 @@
+use_frameworks!
+
+platform :ios, '15.0'
+
+target 'kgatewaylib_Example' do
+  pod 'kgatewaylib', :path => '../'
+
+  target 'kgatewaylib_Tests' do
+    inherit! :search_paths
+  end
+end

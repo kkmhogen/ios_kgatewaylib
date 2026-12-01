@@ -1,0 +1,16 @@
+PODS:
+  - kgatewaylib (1.0.0)
+
+DEPENDENCIES:
+  - kgatewaylib (from `../`)
+
+EXTERNAL SOURCES:
+  kgatewaylib:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  kgatewaylib: 42d0336caaf987a6912ccac6e54c72d8470c677f
+
+PODFILE CHECKSUM: 4d0354f237376dbd0f55ec5c5dd14f8db7e2a393
+
+COCOAPODS: 1.17.0
